@@ -1,0 +1,30 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# 数据库文件（项目已改为内存存储，忽略历史残留）
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# 测试与临时
+_verify.py
+*.log
+*.tmp
